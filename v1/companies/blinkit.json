@@ -1,1 +1,1 @@
-{"d30":[],"d3m":[],"d6m":[],"g6m":[["amount-of-time-for-binary-tree-to-be-infected",100],["group-anagrams",100],["sliding-window-maximum",100]],"all":[["amount-of-time-for-binary-tree-to-be-infected",100],["group-anagrams",100],["sliding-window-maximum",100]]}
+{"d30":[],"d3m":[],"d6m":[["lru-cache",100]],"g6m":[["group-anagrams",100],["amount-of-time-for-binary-tree-to-be-infected",96.4],["sliding-window-maximum",94.1]],"all":[["lru-cache",100],["group-anagrams",74.5],["amount-of-time-for-binary-tree-to-be-infected",71.5],["sliding-window-maximum",69.6]]}

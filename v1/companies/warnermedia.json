@@ -1,1 +1,1 @@
-{"d30":[],"d3m":[],"d6m":[],"g6m":[["roman-to-integer",100],["flatten-nested-list-iterator",89.1]],"all":[["number-of-accounts-that-did-not-stream",100],["roman-to-integer",78.4],["flatten-nested-list-iterator",69.5],["integer-to-roman",69.5],["two-sum",69.5]]}
+{"d30":[],"d3m":[],"d6m":[],"g6m":[["roman-to-integer",100],["two-sum",98.1],["flatten-nested-list-iterator",90.4]],"all":[["number-of-accounts-that-did-not-stream",100],["integer-to-roman",45.6],["roman-to-integer",36.4],["two-sum",35.5],["flatten-nested-list-iterator",32.2]]}

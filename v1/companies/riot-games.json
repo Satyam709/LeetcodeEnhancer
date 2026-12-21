@@ -1,1 +1,1 @@
-{"d30":[],"d3m":[],"d6m":[],"g6m":[["better-compression-of-string",100],["game-of-life",90],["teemo-attacking",90]],"all":[["teemo-attacking",100],["better-compression-of-string",75.9],["game-of-life",67.8],["valid-sudoku",67.8]]}
+{"d30":[],"d3m":[],"d6m":[],"g6m":[["valid-sudoku",100],["game-of-life",86.5],["better-compression-of-string",63.4],["teemo-attacking",5]],"all":[["teemo-attacking",100],["valid-sudoku",72.7],["game-of-life",68.1],["sudoku-solver",61.9],["better-compression-of-string",61.6]]}
